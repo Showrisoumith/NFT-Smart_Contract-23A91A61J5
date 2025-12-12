@@ -1,3 +1,4 @@
+# NFT-Smart_Contract-23A91A61J5
 README — ERC-721 NFT Collection Project
 Overview
 
@@ -76,12 +77,12 @@ Project Structure
 project-root/
 │
 ├── contracts/
-│   └── NftCollection.sol        # Main ERC-721 contract
+│   └── NftCollection.sol        # Main ERC-721 contract
 │
 ├── test/
-│   └── NftCollection.test.js    # Full test suite
+│   └── NftCollection.test.js    # Full test suite
 │
-├── Dockerfile                   # Docker testing environment
+├── Dockerfile                   # Docker testing environment
 ├── .dockerignore
 ├── hardhat.config.js
 ├── package.json
@@ -112,17 +113,17 @@ You should see output similar to:
 
 📜 Smart Contract: Key Functions
 Admin Controls
-Function	Description
-safeMint(to, tokenId)	Admin-only minting with full validations
-pauseMinting()	Pauses minting
-unpauseMinting()	Unpauses minting
+Function    Description
+safeMint(to, tokenId)   Admin-only minting with full validations
+pauseMinting()  Pauses minting
+unpauseMinting()    Unpauses minting
 ERC-721 Core
-Function	Description
-transferFrom()	Transfers a token
-safeTransferFrom()	Safe transfer
-approve()	Approve single token transfer
-setApprovalForAll()	Operator approval
-tokenURI()	Returns metadata URL
+Function    Description
+transferFrom()  Transfers a token
+safeTransferFrom()  Safe transfer
+approve()   Approve single token transfer
+setApprovalForAll() Operator approval
+tokenURI()  Returns metadata URL
 🧪 Testing Summary
 
 The test suite covers:
